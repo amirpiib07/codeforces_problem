@@ -1,0 +1,29 @@
+import sys
+ 
+ 
+def solve() -> None:
+  data = sys.stdin.read().split()
+  if not data:
+    return
+ 
+  t = int(data[0])
+  out = []
+  idx = 1
+ 
+  for _ in range(t):
+    # data[idx] is n, data[idx + 1] is the row string
+    s = data[idx + 1]
+    idx += 2
+ 
+    if "..." in s:
+      out.append("2")
+    else:
+      out.append(str(s.count(".")))
+ 
+  sys.stdout.write("
+".join(out) + "
+")
+ 
+ 
+if __name__ == "__main__":
+  solve()
