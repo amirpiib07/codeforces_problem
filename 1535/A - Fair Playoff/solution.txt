@@ -1,0 +1,12 @@
+t = int(input())
+ 
+for _ in range(t):
+    s1, s2, s3, s4 = map(int, input().split())
+    
+    win1, loss1 = max(s1, s2), min(s1, s2)
+    win2, loss2 = max(s3, s4), min(s3, s4)
+    
+    if win1 < loss2 or win2 < loss1:
+        print("NO")
+    else:
+        print("YES")
