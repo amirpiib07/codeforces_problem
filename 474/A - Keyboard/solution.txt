@@ -1,0 +1,7 @@
+dir_char = input().strip()
+s = input().strip()
+ 
+kb = "qwertyuiopasdfghjkl;zxcvbnm,./"
+shift = -1 if dir_char == 'R' else 1
+ 
+print("".join(kb[kb.index(c) + shift] for c in s))
