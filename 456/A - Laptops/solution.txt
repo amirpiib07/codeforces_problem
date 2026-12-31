@@ -1,0 +1,23 @@
+import sys
+ 
+def solve():
+    data = sys.stdin.read().split()
+    if not data:
+        return
+    
+    n = int(data[0])
+    # Pair each laptop as (price, quality)
+    laptops = [(int(data[i]), int(data[i + 1])) for i in range(1, 2 * n, 2)]
+    
+    # Sort by price (and then quality)
+    laptops.sort()
+    
+    for i in range(n - 1):
+        if laptops[i][1] > laptops[i + 1][1]:
+            print("Happy Alex")
+            return
+            
+    print("Poor Alex")
+ 
+if __name__ == "__main__":
+    solve()
