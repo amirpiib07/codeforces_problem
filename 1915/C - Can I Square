@@ -1,0 +1,33 @@
+<h2><a href="https://codeforces.com/contest/1915/problem/C" target="_blank" rel="noopener noreferrer">1915C — Can I Square?</a></h2>
+
+| | |
+|---|---|
+| **Difficulty** | 800 |
+| **Language** | PyPy 3 |
+| **Verdict** | ✅ Accepted |
+| **Problem Link** | [Codeforces 1915C](https://codeforces.com/contest/1915/problem/C) |
+
+## Topics
+`binary search` `implementation`
+
+---
+
+## Problem Statement
+
+<div class="header"><div class="title">C. Can I Square?</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Calin has $$$n$$$ buckets, the $$$i$$$-th of which contains $$$a_i$$$ wooden squares of side length $$$1$$$.</p><p>Can Calin build a square using <span class="tex-font-style-bf">all</span> the given squares?</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains a single integer $$$t$$$ ($$$1 \leq t \leq 10^4$$$) — the number of test cases.</p><p>The first line of each test case contains a single integer $$$n$$$ ($$$1 \leq n \leq 2 \cdot 10^5$$$) — the number of buckets.</p><p>The second line of each test case contains $$$n$$$ integers $$$a_1, \ldots, a_n$$$ ($$$1 \leq a_i \leq 10^9$$$) — the number of squares in each bucket.</p><p>The sum of $$$n$$$ over all test cases does not exceed $$$2 \cdot 10^5$$$.</p></div><div class="output-specification"><div class="section-title">Output</div><p>For each test case, output "<span class="tex-font-style-tt">YES</span>" if Calin can build a square using <span class="tex-font-style-bf">all</span> of the given $$$1 \times 1$$$ squares, and "<span class="tex-font-style-tt">NO</span>" otherwise.</p><p>You can output the answer in any case (for example, the strings "<span class="tex-font-style-tt">yEs</span>", "<span class="tex-font-style-tt">yes</span>", "<span class="tex-font-style-tt">Yes</span>" and "<span class="tex-font-style-tt">YES</span>" will be recognized as a positive answer).</p></div><div class="sample-tests"><div class="section-title">Example</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id0040056473580701213" id="id002924783011886628" class="input-output-copier">Copy</div></div><pre data-content="5
+1
+9
+2
+14 2
+7
+1 2 3 4 5 6 7
+6
+1 3 5 7 9 11
+4
+2 2 2 2
+" id="id0040056473580701213"><div class="test-example-line test-example-line-even test-example-line-0">5</div><div class="test-example-line test-example-line-odd test-example-line-1">1</div><div class="test-example-line test-example-line-odd test-example-line-1">9</div><div class="test-example-line test-example-line-even test-example-line-2">2</div><div class="test-example-line test-example-line-even test-example-line-2">14 2</div><div class="test-example-line test-example-line-odd test-example-line-3">7</div><div class="test-example-line test-example-line-odd test-example-line-3">1 2 3 4 5 6 7</div><div class="test-example-line test-example-line-even test-example-line-4">6</div><div class="test-example-line test-example-line-even test-example-line-4">1 3 5 7 9 11</div><div class="test-example-line test-example-line-odd test-example-line-5">4</div><div class="test-example-line test-example-line-odd test-example-line-5">2 2 2 2</div></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id002518377431957719" id="id006192143113632355" class="input-output-copier">Copy</div></div><pre id="id002518377431957719">YES
+YES
+NO
+YES
+NO
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p>In the first test case, Calin can build a $$$3 \times 3$$$ square.</p><p>In the second test case, Calin can build a $$$4 \times 4$$$ square.</p><p>In the third test case, Calin cannot build a square using all the given squares.</p></div>
